@@ -1,5 +1,6 @@
-These are extensiona that use Beamer:
+These are extensions that use Beamer:
 
-1. [backbone.collection-view](https://github.com/orizens/backbone.collection-view)
-2. [backbone.transition](https://github.com/orizens/backbone-transition)
-3. [backbone.switcher](https://github.com/orizens/backbone-switcher)
+* [backbone.collection-view](https://github.com/orizens/backbone.collection-view)
+* [backbone.transition](https://github.com/orizens/backbone-transition)
+* [backbone.switcher](https://github.com/orizens/backbone-switcher)
+* [Backbone.EventSource](https://github.com/NervosaX/Backbone.EventSource)
